@@ -2,7 +2,8 @@
 <rss version="2.0"
   xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
   xmlns:atom="http://www.w3.org/2005/Atom"
-  xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:psc="http://podlove.org/simple-chapters">
   <channel>
     <title>Cybersecurity and AI News</title>
     <link>https://jasperhenria.github.io/cybersecurity-and-ai-news/</link>
@@ -28,12 +29,30 @@
     <itunes:type>episodic</itunes:type>
     <item>
       <title>AI Attacks, a HelloFresh Breach and Grok 4.8 — 27 December 2026</title>
-      <description>Jasper and Henria cover PaperCut's AI-generated attacks, the HelloFresh breach, Musk's Grok 4.8 swap, Anthropic's open-source scanner, Rajasthan's ransomware shutdown and South Korea's AI song royalties.</description>
+      <description>Jasper and Henria cover PaperCut's AI-generated attacks, the HelloFresh breach, Musk's Grok 4.8 swap, Anthropic's open-source scanner, Rajasthan's ransomware shutdown and South Korea's AI song royalties.
+
+Chapters:
+00:00 Intro: today's headlines
+00:54 PaperCut AI-generated attacks
+02:35 HelloFresh breach
+04:01 Grok 4.8 model swap
+05:18 Anthropic open-source scanner
+06:11 Rajasthan ransomware shutdown
+06:58 South Korea AI song royalties</description>
       <pubDate>Sun, 27 Dec 2026 00:20:00 GMT</pubDate>
       <enclosure url="https://muse.ai/podcasts/media/1429965060207996/a104f4cb-c7a0-401b-9652-09415870bd0a/ep-06e2026b-5551-450c-8ec9-252865f1eac0.mp3" length="7971428" type="audio/mpeg"/>
       <guid isPermaLink="false">ep-06e2026b-5551-450c-8ec9-252865f1eac0</guid>
       <itunes:duration>496</itunes:duration>
       <itunes:image href="https://jasperhenria.github.io/cybersecurity-and-ai-news/cover-v4.jpg"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00" title="Intro: today's headlines"/>
+        <psc:chapter start="00:00:54" title="PaperCut AI-generated attacks"/>
+        <psc:chapter start="00:02:35" title="HelloFresh breach"/>
+        <psc:chapter start="00:04:01" title="Grok 4.8 model swap"/>
+        <psc:chapter start="00:05:18" title="Anthropic open-source scanner"/>
+        <psc:chapter start="00:06:11" title="Rajasthan ransomware shutdown"/>
+        <psc:chapter start="00:06:58" title="South Korea AI song royalties"/>
+      </psc:chapters>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episode>1</itunes:episode>
     </item>
