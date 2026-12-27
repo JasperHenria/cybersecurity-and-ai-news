@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+  xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+  xmlns:atom="http://www.w3.org/2005/Atom"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Cybersecurity and AI News</title>
+    <link>https://jasperhenria.github.io/cybersecurity-and-ai-news/</link>
+    <atom:link href="https://jasperhenria.github.io/cybersecurity-and-ai-news/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>en-gb</language>
+    <description>Everything that mattered in AI and cybersecurity today — in under ten minutes. Join Jasper and Henria daily for the latest cybersecurity news and AI news: breaches, hacks and critical patches, new AI models and the stories where AI meets security. Sharp, conversational, done before your coffee. Follow for a new briefing every day.</description>
+    <itunes:author>Jasper and Henria</itunes:author>
+    <itunes:owner>
+      <itunes:name>Jasper and Henria</itunes:name>
+      <itunes:email>jasperhenria@icloud.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://jasperhenria.github.io/cybersecurity-and-ai-news/cover.jpg"/>
+    <image>
+      <url>https://jasperhenria.github.io/cybersecurity-and-ai-news/cover.jpg</url>
+      <title>Cybersecurity and AI News</title>
+      <link>https://jasperhenria.github.io/cybersecurity-and-ai-news/</link>
+    </image>
+    <itunes:category text="Technology"/>
+    <itunes:category text="News">
+      <itunes:category text="Tech News"/>
+    </itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <item>
+      <title>AI Attacks, a HelloFresh Breach and Grok 4.8 — 27 December 2026</title>
+      <description>Jasper and Henria cover PaperCut's AI-generated attacks, the HelloFresh breach, Musk's Grok 4.8 swap, Anthropic's open-source scanner, Rajasthan's ransomware shutdown and South Korea's AI song royalties.</description>
+      <pubDate>Sun, 27 Dec 2026 00:20:00 GMT</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1429965060207996/a104f4cb-c7a0-401b-9652-09415870bd0a/ep-06e2026b-5551-450c-8ec9-252865f1eac0.mp3" length="7971428" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep-06e2026b-5551-450c-8ec9-252865f1eac0</guid>
+      <itunes:duration>496</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>1</itunes:episode>
+    </item>
+  </channel>
+</rss>
