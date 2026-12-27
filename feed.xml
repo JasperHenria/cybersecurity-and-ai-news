@@ -33,6 +33,7 @@
       <enclosure url="https://muse.ai/podcasts/media/1429965060207996/a104f4cb-c7a0-401b-9652-09415870bd0a/ep-06e2026b-5551-450c-8ec9-252865f1eac0.mp3" length="7971428" type="audio/mpeg"/>
       <guid isPermaLink="false">ep-06e2026b-5551-450c-8ec9-252865f1eac0</guid>
       <itunes:duration>496</itunes:duration>
+      <itunes:image href="https://jasperhenria.github.io/cybersecurity-and-ai-news/cover-v3.jpg"/>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episode>1</itunes:episode>
     </item>
