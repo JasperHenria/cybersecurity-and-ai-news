@@ -28,6 +28,39 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Halo2Shell HaloPSA Exploit, Vodafone UK Breach, Mistral Vibe Intrusion, Trump Lets AI Chip Export Bill Become Law, Gemini Crypto Safeguards — 28 December 2026</title>
+      <description>Jasper and Henria cover the Halo2Shell HaloPSA exploit, the Vodafone UK breach, Mistral&#x27;s Vibe sandbox intrusion, Orlando Health&#x27;s AI-agent claim, Trump&#x27;s AI chip export bill, Gemini cryptography safeguards, OpenAI&#x27;s unverified maths claim and SK hynix HBM4E. Update: Halo patched all hosted instances and brought them back online at 06:25 UTC.
+
+Chapters:
+00:00 Halo2Shell HaloPSA exploit
+03:03 Vodafone UK breach
+04:18 Mistral Vibe sandbox intrusion
+06:07 Orlando Health Artex claim
+07:22 Trump AI chip export bill
+08:36 Gemini cryptography safeguards
+09:43 OpenAI Birch and Swinnerton-Dyer claim
+10:59 SK hynix HBM4E
+11:57 Wrap-up</description>
+      <pubDate>Mon, 28 Dec 2026 09:53:00 GMT</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1429965060207996/a104f4cb-c7a0-401b-9652-09415870bd0a/ep-dd548f20-482c-48d2-868d-8439860a898f.mp3" length="11944292" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep-dd548f20-482c-48d2-868d-8439860a898f</guid>
+      <itunes:duration>745</itunes:duration>
+      <itunes:image href="https://jasperhenria.github.io/cybersecurity-and-ai-news/cover-v4.jpg"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00" title="Halo2Shell HaloPSA exploit"/>
+        <psc:chapter start="00:03:03" title="Vodafone UK breach"/>
+        <psc:chapter start="00:04:18" title="Mistral Vibe sandbox intrusion"/>
+        <psc:chapter start="00:06:07" title="Orlando Health Artex claim"/>
+        <psc:chapter start="00:07:22" title="Trump AI chip export bill"/>
+        <psc:chapter start="00:08:36" title="Gemini cryptography safeguards"/>
+        <psc:chapter start="00:09:43" title="OpenAI Birch and Swinnerton-Dyer claim"/>
+        <psc:chapter start="00:10:59" title="SK hynix HBM4E"/>
+        <psc:chapter start="00:11:57" title="Wrap-up"/>
+      </psc:chapters>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>2</itunes:episode>
+    </item>
+    <item>
       <title>AI Attacks, a HelloFresh Breach and Grok 4.8 — 27 December 2026</title>
       <description>Jasper and Henria cover PaperCut's AI-generated attacks, the HelloFresh breach, Musk's Grok 4.8 swap, Anthropic's open-source scanner, Rajasthan's ransomware shutdown and South Korea's AI song royalties.
 
