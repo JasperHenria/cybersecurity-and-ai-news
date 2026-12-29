@@ -28,6 +28,43 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>CISA Patch Deadline, PaperCut Attacks, China AI Law, MiniMax M4 — 29 December 2026</title>
+      <description>Cybersecurity and AI news for Tuesday 29 December 2026 with Jasper and Henria: CISA adds three actively exploited flaws with a 31 December federal deadline, PaperCut ships urgent fixes, Springer Nature restores platforms, Spark New Zealand warns about 85,000 customers, China&#x27;s draft AI law gets a first reading, Singapore charges Megaspeed over Nvidia H800 servers, Proofpoint completes its Varonis acquisition, South Korea sets AI-agent liability guidance, and MiniMax M4 posts preview benchmarks.
+
+Chapters:
+00:00 Hook and headlines
+00:41 CISA patch deadline
+01:59 PaperCut patches chained flaws
+03:49 Springer Nature disrupted
+04:51 Spark NZ breach warning
+06:08 China draft AI law
+06:54 Singapore charges Megaspeed
+08:07 Proofpoint buys Varonis
+09:09 South Korea agent liability
+10:34 MiniMax M4 preview
+12:12 Wrap-up</description>
+      <pubDate>Tue, 29 Dec 2026 06:08:45 GMT</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1429965060207996/a104f4cb-c7a0-401b-9652-09415870bd0a/ep-c4c62406-2ace-4802-bc30-629bdff2a1c8.mp3" length="12295652" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep-c4c62406-2ace-4802-bc30-629bdff2a1c8</guid>
+      <itunes:duration>767</itunes:duration>
+      <itunes:image href="https://jasperhenria.github.io/cybersecurity-and-ai-news/cover-v4.jpg"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00" title="Hook and headlines"/>
+        <psc:chapter start="00:00:41" title="CISA patch deadline"/>
+        <psc:chapter start="00:01:59" title="PaperCut patches chained flaws"/>
+        <psc:chapter start="00:03:49" title="Springer Nature disrupted"/>
+        <psc:chapter start="00:04:51" title="Spark NZ breach warning"/>
+        <psc:chapter start="00:06:08" title="China draft AI law"/>
+        <psc:chapter start="00:06:54" title="Singapore charges Megaspeed"/>
+        <psc:chapter start="00:08:07" title="Proofpoint buys Varonis"/>
+        <psc:chapter start="00:09:09" title="South Korea agent liability"/>
+        <psc:chapter start="00:10:34" title="MiniMax M4 preview"/>
+        <psc:chapter start="00:12:12" title="Wrap-up"/>
+      </psc:chapters>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>3</itunes:episode>
+    </item>
+    <item>
       <title>Halo2Shell HaloPSA Exploit, Vodafone UK Breach, Mistral Vibe Intrusion, Trump Lets AI Chip Export Bill Become Law, Gemini Crypto Safeguards — 28 December 2026</title>
       <description>Jasper and Henria cover the Halo2Shell HaloPSA exploit, the Vodafone UK breach, Mistral&#x27;s Vibe sandbox intrusion, Orlando Health&#x27;s AI-agent claim, Trump&#x27;s AI chip export bill, Gemini cryptography safeguards, OpenAI&#x27;s unverified maths claim and SK hynix HBM4E. Update: Halo patched all hosted instances and brought them back online at 06:25 UTC.
 
