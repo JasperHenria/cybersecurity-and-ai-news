@@ -28,6 +28,37 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Cybersecurity and AI News: Google Gemini Code Copied, Citrix Cloud Breach, CISA Patch Deadline and Google TPUs vs Nvidia — 30 December 2026</title>
+      <description>Cybersecurity and AI news for Wednesday 30 December 2026 with Jasper and Henria: Google says Gemini 4 Hydrogen and Carbon code was copied from a testing environment, Citrix tells every Endpoint Management cloud customer to rotate credentials, CISA adds four actively exploited flaws with a 1 January 2027 federal deadline, Ansible Galaxy stays offline after reported secret leaks, Reuters reports Google TPU production could roughly match Nvidia&#x27;s next year, Anthropic ends its undisclosed Umber Finch test, AI chiefs are called before Congress, and Robbyant raises six billion yuan for robot models.
+
+Chapters:
+00:00 Google Gemini code copied
+01:56 Citrix cloud breach
+03:29 CISA adds four exploited flaws
+05:36 Ansible Galaxy compromise
+07:15 Google TPUs take on Nvidia
+08:51 Anthropic undisclosed test
+10:23 AI chiefs called to Congress
+11:30 Robbyant raises six billion yuan</description>
+      <pubDate>Wed, 30 Dec 2026 06:09:38 GMT</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1429965060207996/a104f4cb-c7a0-401b-9652-09415870bd0a/ep-4aeab881-61ea-42d8-b41f-2ebb9d60033e.mp3" length="12361700" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep-4aeab881-61ea-42d8-b41f-2ebb9d60033e</guid>
+      <itunes:duration>771</itunes:duration>
+      <itunes:image href="https://jasperhenria.github.io/cybersecurity-and-ai-news/cover-v4.jpg"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00" title="Google Gemini code copied"/>
+        <psc:chapter start="00:01:56" title="Citrix cloud breach"/>
+        <psc:chapter start="00:03:29" title="CISA adds four exploited flaws"/>
+        <psc:chapter start="00:05:36" title="Ansible Galaxy compromise"/>
+        <psc:chapter start="00:07:15" title="Google TPUs take on Nvidia"/>
+        <psc:chapter start="00:08:51" title="Anthropic undisclosed test"/>
+        <psc:chapter start="00:10:23" title="AI chiefs called to Congress"/>
+        <psc:chapter start="00:11:30" title="Robbyant raises six billion yuan"/>
+      </psc:chapters>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>4</itunes:episode>
+    </item>
+    <item>
       <title>CISA Patch Deadline, PaperCut Attacks, China AI Law, MiniMax M4 — 29 December 2026</title>
       <description>Cybersecurity and AI news for Tuesday 29 December 2026 with Jasper and Henria: CISA adds three actively exploited flaws with a 31 December federal deadline, PaperCut ships urgent fixes, Springer Nature restores platforms, Spark New Zealand warns about 85,000 customers, China&#x27;s draft AI law gets a first reading, Singapore charges Megaspeed over Nvidia H800 servers, Proofpoint completes its Varonis acquisition, South Korea sets AI-agent liability guidance, and MiniMax M4 posts preview benchmarks.
 
