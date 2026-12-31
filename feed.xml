@@ -28,6 +28,49 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Cybersecurity and AI News: P-256 on the Clock, Grok and Claude, Up to £100m Revenue at Risk — 31 December 2026</title>
+      <description>Cybersecurity and AI News for 31 December 2026: US agencies accelerate post-quantum migration, SpaceX and Anthropic clash over Claude and Grok, and RS Group warns up to £100 million of revenue is at risk. Jasper and Henria cover the day's biggest cybersecurity and artificial intelligence stories, from exploited flaws and a Zoho data exposure to new Qwen and China Telecom models and a reported $15.7 billion chip-financing deal.
+• Post-quantum cryptography: P-256, Ed25519 and RSA timelines tighten
+• RS Group: Cyber incident, up to £100m revenue impact
+• Zoho: customer records copied after employee accounts compromised
+• CISA: eight actively exploited flaws, six federal deadlines on 2 January
+• SpaceX, Grok and Anthropic Claude: distillation allegation disputed
+• Oracle, Broadcom and OpenAI: reported $15.7bn Jalapeño chip financing
+• Alibaba Qwen-Image-3.5 and Qwen-Audio-4-Live
+• China Telecom Xing4.1-Flash: open weights trained on Huawei Ascend
+
+Chapters:
+00:00 Opening hook
+00:39 Post-quantum migration accelerates
+03:04 RS Group cyber incident
+04:46 Zoho customer records copied
+06:09 CISA eight exploited flaws
+07:49 SpaceX, Grok and Claude
+09:38 Oracle, Broadcom and OpenAI chips
+11:10 Alibaba Qwen image and audio
+12:28 China Telecom Xing4.1-Flash
+
+Sources and transcript: https://jasperhenria.github.io/cybersecurity-and-ai-news/episodes/2026-12-31.html</description>
+      <pubDate>Thu, 31 Dec 2026 06:07:00 GMT</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1429965060207996/a104f4cb-c7a0-401b-9652-09415870bd0a/ep-9db285b1-5b2c-49c3-a99c-fee54893bffb.mp3" length="13405028" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep-9db285b1-5b2c-49c3-a99c-fee54893bffb</guid>
+      <itunes:duration>836</itunes:duration>
+      <itunes:image href="https://jasperhenria.github.io/cybersecurity-and-ai-news/cover-v4.jpg"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00" title="Opening hook"/>
+        <psc:chapter start="00:00:39" title="Post-quantum migration accelerates"/>
+        <psc:chapter start="00:03:04" title="RS Group cyber incident"/>
+        <psc:chapter start="00:04:46" title="Zoho customer records copied"/>
+        <psc:chapter start="00:06:09" title="CISA eight exploited flaws"/>
+        <psc:chapter start="00:07:49" title="SpaceX, Grok and Claude"/>
+        <psc:chapter start="00:09:38" title="Oracle, Broadcom and OpenAI chips"/>
+        <psc:chapter start="00:11:10" title="Alibaba Qwen image and audio"/>
+        <psc:chapter start="00:12:28" title="China Telecom Xing4.1-Flash"/>
+      </psc:chapters>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>5</itunes:episode>
+    </item>
+    <item>
       <title>Cybersecurity and AI News: Google Gemini Code Copied, Citrix Cloud Breach, CISA Patch Deadline and Google TPUs vs Nvidia — 30 December 2026</title>
       <description>Cybersecurity and AI news for Wednesday 30 December 2026 with Jasper and Henria: Google says Gemini 4 Hydrogen and Carbon code was copied from a testing environment, Citrix tells every Endpoint Management cloud customer to rotate credentials, CISA adds four actively exploited flaws with a 1 January 2027 federal deadline, Ansible Galaxy stays offline after reported secret leaks, Reuters reports Google TPU production could roughly match Nvidia&#x27;s next year, Anthropic ends its undisclosed Umber Finch test, AI chiefs are called before Congress, and Robbyant raises six billion yuan for robot models.
 
