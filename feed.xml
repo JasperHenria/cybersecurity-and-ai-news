@@ -28,6 +28,49 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Cybersecurity and AI News: Foxit Secrets, Grok 5, iPhone Exploit and New AI Laws — 1 January 2027</title>
+      <description>Cybersecurity and AI news for Friday 1 January 2027: Foxit customers are told to delete exposed Microsoft Entra secrets and not create replacements yet, Grok 5 enters closed beta, researchers track the rapidly changing iPhone d0wnp0ur exploit, River-1-Base releases 2.66-trillion-parameter open weights, Anthropic discloses chat titles sent to Sift, HaloPSA exploitation is confirmed by CISA, GitHub patches an Actions control-plane flaw, and New York and Illinois frontier-AI laws take effect. Hosted by Jasper and Henria.
+• Foxit breach: delete Entra directory-sync secrets, do not recreate yet, review SAML separately
+• Grok 5 closed beta: Artificial Analysis 60, pricing tiers and access limits
+• iPhone d0wnp0ur: exploit being refined, update to iOS 27.3
+• River-1-Base: ungated weights, vendor-reported training figures, licence naming rule
+• Anthropic and Sift: chat titles, Code and Duet scope, possible location collection
+• HaloPSA update: CISA KEV, CVE-2026-160777, preserve evidence and hunt for persistence
+• GitHub Actions: control-plane patch, token exception notified
+• AI laws: New York RAISE Act and Illinois AI Safety Measures Act begin
+
+Chapters:
+00:00 Opening hook
+00:45 Foxit secrets breach
+02:57 Grok 5 closed beta
+05:12 iPhone d0wnp0ur exploit
+06:44 River-1-Base open weights
+08:29 Anthropic Sift disclosure
+10:09 HaloPSA exploitation update
+11:20 GitHub Actions flaw
+12:30 New York and Illinois AI laws
+
+Sources and transcript: https://jasperhenria.github.io/cybersecurity-and-ai-news/episodes/2027-01-01.html</description>
+      <pubDate>Fri, 01 Jan 2027 06:07:21 GMT</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1429965060207996/a104f4cb-c7a0-401b-9652-09415870bd0a/ep-c606bf38-e297-4feb-b898-011d65ef54b3.mp3" length="13427300" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep-c606bf38-e297-4feb-b898-011d65ef54b3</guid>
+      <itunes:duration>837</itunes:duration>
+      <itunes:image href="https://jasperhenria.github.io/cybersecurity-and-ai-news/cover-v4.jpg"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00" title="Opening hook"/>
+        <psc:chapter start="00:00:45" title="Foxit secrets breach"/>
+        <psc:chapter start="00:02:57" title="Grok 5 closed beta"/>
+        <psc:chapter start="00:05:12" title="iPhone d0wnp0ur exploit"/>
+        <psc:chapter start="00:06:44" title="River-1-Base open weights"/>
+        <psc:chapter start="00:08:29" title="Anthropic Sift disclosure"/>
+        <psc:chapter start="00:10:09" title="HaloPSA exploitation update"/>
+        <psc:chapter start="00:11:20" title="GitHub Actions flaw"/>
+        <psc:chapter start="00:12:30" title="New York and Illinois AI laws"/>
+      </psc:chapters>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>6</itunes:episode>
+    </item>
+    <item>
       <title>Cybersecurity and AI News: P-256 on the Clock, Grok and Claude, Up to £100m Revenue at Risk — 31 December 2026</title>
       <description>Cybersecurity and AI News for 31 December 2026: US agencies accelerate post-quantum migration, SpaceX and Anthropic clash over Claude and Grok, and RS Group warns up to £100 million of revenue is at risk. Jasper and Henria cover the day's biggest cybersecurity and artificial intelligence stories, from exploited flaws and a Zoho data exposure to new Qwen and China Telecom models and a reported $15.7 billion chip-financing deal.
 • Post-quantum cryptography: P-256, Ed25519 and RSA timelines tighten
